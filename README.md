@@ -1,16 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+VeriTrace AI – Grounded Software Spec-to-Compliance Checker
+AI-Powered Software Requirements Analysis and Compliance Verification
 
-# Run and deploy your AI Studio app
+VeriTrace AI is an AI-powered application designed to analyze software requirements, verify compliance, and identify gaps between software specifications and implementation standards. It helps developers and organizations ensure that software projects meet their defined requirements through intelligent, evidence-based analysis.
+🚀 Project Overview
+Software development projects often face challenges in maintaining consistency between requirements, technical specifications, and compliance standards.
 
-This contains everything you need to run your app locally.
+VeriTrace AI addresses these challenges by using Artificial Intelligence to analyze software specifications, identify missing requirements, detect inconsistencies, and provide traceable compliance insights.
 
-View your app in AI Studio: https://ai.studio/apps/242be28c-e8ee-4e28-874c-f7c735a2e812
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+The platform aims to make software verification more accurate, transparent, and efficient.
 
 
 1. Install dependencies:
